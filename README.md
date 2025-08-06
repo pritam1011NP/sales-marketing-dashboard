@@ -62,11 +62,11 @@ It uses a normalized SQL dataset that has been imported and modeled in Power BI 
 
 ---
 
-## ✍️ Author
+## ✍ Author
 
-**Pritam M.**  
+**Pritam Majumder**  
 Data Analyst & Dashboard Designer  
-[LinkedIn Profile (Optional)](https://www.linkedin.com)
+
 
 ---
 
